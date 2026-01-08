@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Detalle del vehículo | D.C MOTORS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+  --bg:#0f1115;
+  --card:#1a1d23;
+  --text:#f1f1f1;
+  --muted:#b3b3b3;
+  --green:#25d366;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{background:var(--bg);color:var(--text)}
+
+header{
+  padding:20px 40px;
+}
+header a{
+  color:var(--muted);
+  text-decoration:none;
+  font-size:14px;
+}
+
+.hero img{
+  width:100%;
+  height:60vh;
+  object-fit:cover;
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:40px;
+}
+
+.card{
+  background:var(--card);
+  border-radius:20px;
+  padding:35px;
+}
+
+.card h2{
+  font-size:2em;
+  margin-bottom:10px;
+}
+
+.specs{
+  color:var(--muted);
+  margin-bottom:20px;
+}
+
+.price{
+  font-size:1.8em;
+  margin-bottom:30px;
+}
+
+.whatsapp{
+  display:inline-block;
+  padding:15px 40px;
+  background:var(--green);
+  color:white;
+  border-radius:40px;
+  text-decoration:none;
+  font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a href="index.html">← Volver a vehículos</a>
+</header>
+
+<div class="hero">
+  <img id="img" src="">
+</div>
+
+<div class="container">
+  <div class="card">
+    <h2 id="name"></h2>
+    <p class="specs" id="specs"></p>
+    <div class="price" id="price"></div>
+    <a id="wa" class="whatsapp" target="_blank">Consultar por WhatsApp</a>
+  </div>
+</div>
+
+<script>
+const autos = {
+  logan:{
+    n:"Renault Logan",
+    i:"https://images.unsplash.com/photo-1549924231-f129b911e442",
+    s:"Año 2020 · 65.000 km · Manual · Excelente estado",
+    p:"$9.200.000"
+  },
+  sandero:{
+    n:"Renault Sandero",
+    i:"https://images.unsplash.com/photo-1552519507-da3b142c6e3d",
+    s:"Año 2019 · 80.000 km · Manual · Muy buen estado",
+    p:"$8.500.000"
+  },
+  onix:{
+    n:"Chevrolet Onix",
+    i:"https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2",
+    s:"Año 2021 · 55.000 km · Manual · Excelente estado",
+    p:"$10.100.000"
+  },
+  corolla:{
+    n:"Toyota Corolla",
+    i:"https://images.unsplash.com/photo-1618843479313-40f5c0c0c1ff",
+    s:"Año 2019 · 88.000 km · Automático · Excelente estado",
+    p:"$16.200.000"
+  }
+};
+
+// si no hay parámetro, carga Logan por defecto
+const params = new URLSearchParams(window.location.search);
+const key = params.get("auto") || "logan";
+const a = autos[key];
+
+document.getElementById("name").innerText = a.n;
+document.getElementById("specs").innerText = a.s;
+document.getElementById("price").innerText = a.p;
+
+const img = document.getElementById("img");
+img.src = a.i;
+img.onerror = () => {
+  img.src = "https://images.unsplash.com/photo-1503376780353-7e6692767b70";
+};
+
+document.getElementById("wa").href =
+  "https://wa.me/573137437929?text=" +
+  encodeURIComponent("Hola, estoy interesado en el " + a.n + " que vi en D.C MOTORS");
+</script>
+
+</body>
+</html>

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>D.C MOTORS | Venta de Vehículos</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+  --bg:#0f1115;
+  --card:#1a1d23;
+  --text:#f1f1f1;
+  --muted:#b3b3b3;
+  --accent:#d4af37;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* HEADER */
+header{
+  background:#0b0d11;
+  padding:20px 50px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid #222;
+}
+
+header h1{
+  letter-spacing:2px;
+  font-size:1.5em;
+}
+
+nav a{
+  color:var(--muted);
+  text-decoration:none;
+  margin-left:30px;
+  font-size:.95em;
+}
+
+nav a:hover{
+  color:var(--accent);
+}
+
+/* HERO */
+.hero{
+  height:75vh;
+  background:url("https://images.unsplash.com/photo-1503376780353-7e6692767b70") center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  padding:60px;
+}
+
+.hero-box{
+  background:rgba(0,0,0,.65);
+  padding:45px;
+  max-width:520px;
+  border-radius:16px;
+}
+
+.hero-box h2{
+  font-size:2.5em;
+  margin-bottom:15px;
+}
+
+.hero-box p{
+  color:var(--muted);
+  margin-bottom:25px;
+}
+
+.hero-box a{
+  padding:14px 35px;
+  background:var(--accent);
+  color:#000;
+  text-decoration:none;
+  border-radius:30px;
+  font-weight:bold;
+}
+
+/* SECTION */
+.section{
+  padding:70px 40px;
+  max-width:1200px;
+  margin:auto;
+}
+
+.section h3{
+  text-align:center;
+  font-size:2.1em;
+  margin-bottom:50px;
+}
+
+/* CARDS */
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="D.C MOTORS - Venta de vehículos usados seleccionados. Encuentra Renault, Chevrolet, Toyota y más.">
+  <title>D.C MOTORS | Venta de Vehículos</title>
+  <style>
+    :root{
+      --bg:#0f1115;
+      --card:#1a1d23;
+      --text:#f1f1f1;
+      --muted:#b3b3b3;
+      --accent:#d4af37;
+      --gap:24px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Arial,Helvetica,sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+    }
+
+    a{color:inherit}
+
+    /* Skip link */
+    .skip-link{
+      position:absolute;
+      left:-999px;
+      top:auto;
+      width:1px;
+      height:1px;
+      overflow:hidden;
+    }
+    .skip-link:focus{
+      left:8px;
+      top:8px;
+      width:auto;
+      height:auto;
+      padding:8px 12px;
+      background:#fff;
+      color:#000;
+      z-index:9999;
+    }
+
+    header{
+      background:#0b0d11;
+      padding:16px 28px;
+      display:flex;
+      gap:12px;
+      align-items:center;
+      border-bottom:1px solid #222;
+      position:relative;
+    }
+    header h1{font-size:1.25rem;letter-spacing:2px;margin:0}
+    nav{
+      margin-left:auto;
+    }
+    .nav-list{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+    .nav-list a{color:var(--muted);text-decoration:none;font-size:.95rem}
+    .nav-list a:hover,.nav-list a:focus{color:var(--accent);outline:none}
+
+    .menu-toggle{display:none;background:transparent;border:1px solid transparent;color:var(--muted);padding:8px;border-radius:6px}
+    .menu-toggle:focus{outline:3px solid var(--accent)}
+
+    .hero{
+      min-height:56vh;
+      background:url("https://images.unsplash.com/photo-1503376780353-7e6692767b70") center/cover no-repeat;
+      display:flex;align-items:center;padding:40px;
+    }
+    .hero-box{background:rgba(0,0,0,.65);padding:28px;max-width:520px;border-radius:12px}
+    .hero-box h2{font-size:2rem;margin:0 0 12px}
+    .hero-box p{color:var(--muted);margin:0 0 18px}
+    .btn{display:inline-block;padding:10px 22px;border-radius:999px;background:var(--accent);color:#000;text-decoration:none;font-weight:700}
+
+    .section{Padding:48px 20px;max-width:1200px;margin:0 auto}
+    .section h3{text-align:center;font-size:1.75rem;margin-bottom:32px}
+
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--gap)}
+    .card{background:var(--card);border-radius:12px;overflow:hidden;transition:transform .25s}
+    .card:focus-within,.card:hover{transform:translateY(-6px)}
+    .card img{width:100%;height:200px;object-fit:cover;display:block}
+    .card-content{padding:18px}
+    .card-content h4{font-size:1.1rem;margin:0 0 6px}
+    .details{font-size:.9rem;color:var(--muted);margin-bottom:8px}
+    .price{font-size:1rem;margin-bottom:12px}
+    .card-content a{display:inline-block;padding:10px 14px;background:#000;color:#fff;text-decoration:none;border-radius:20px;font-weight:700}
+    .card-content a:focus{outline:3px solid var(--accent)}
+
+    footer{background:#0b0d11;padding:20px;text-align:center;color:var(--muted);font-size:.85rem}
+
+    /* Responsive */
+    @media (max-width:720px){
+      .hero{padding:28px}
+      .hero-box h2{font-size:1.5rem}
+      .menu-toggle{display:inline-block;margin-left:auto}
+      .nav-list{display:none;position:absolute;right:16px;top:56px;background:#0b0d11;padding:12px;border-radius:8px;flex-direction:column}
+      .nav-list.show{display:flex}
+    }
+
+    /* Focus visible */
+    :focus{outline:3px solid var(--accent)}
+  </style>
+  <script>
+    // Pequeño script para menú responsive
+    document.addEventListener('DOMContentLoaded',function(){
+      const btn=document.getElementById('menuToggle');
+      const list=document.getElementById('navList');
+      if(btn){btn.addEventListener('click',function(){list.classList.toggle('show');btn.setAttribute('aria-expanded', list.classList.contains('show'))})}
+    });
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header>
+    <h1>D.C MOTORS</h1>
+    <button id="menuToggle" class="menu-toggle" aria-controls="navList" aria-expanded="false">Menú</button>
+    <nav aria-label="Navegación principal">
+      <ul id="navList" class="nav-list">
+        <li><a href="#vehiculos">Vehículos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-label="Hero - Encuentra tu vehículo">
+      <div class="hero-box">
+        <h2>Tu próximo vehículo te está esperando</h2>
+        <p>Unidades seleccionadas · Listas para entrega</p>
+        <a class="btn" href="#vehiculos">Ver vehículos</a>
+      </div>
+    </section>
+
+    <section class="section" id="vehiculos">
+      <h3>Vehículos disponibles</h3>
+      <div class="cards">
+
+        <article class="card" aria-labelledby="sandero-title">
+          <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d" alt="Renault Sandero estacionado" loading="lazy">
+          <div class="card-content">
+            <h4 id="sandero-title">Renault Sandero</h4>
+            <p class="details">2019 · 80.000 km · Manual</p>
+            <p class="price">$8.500.000</p>
+            <a href="auto.html?auto=sandero">Ver detalles</a>
+          </div>
+        </article>
+
+        <article class="card" aria-labelledby="logan-title">
+          <img src="https://images.unsplash.com/photo-1549924231-f129b911e442" alt="Renault Logan en exposición" loading="lazy">
+          <div class="card-content">
+            <h4 id="logan-title">Renault Logan</h4>
+            <p class="details">2020 · 65.000 km · Manual</p>
+            <p class="price">$9.200.000</p>
+            <a href="auto.html?auto=logan">Ver detalles</a>
+          </div>
+        </article>
+
+        <article class="card" aria-labelledby="onix-title">
+          <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2" alt="Chevrolet Onix visto de frente" loading="lazy">
+          <div class="card-content">
+            <h4 id="onix-title">Chevrolet Onix</h4>
+            <p class="details">2021 · 55.000 km · Manual</p>
+            <p class="price">$10.100.000</p>
+            <a href="auto.html?auto=onix">Ver detalles</a>
+          </div>
+        </article>
+
+        <article class="card" aria-labelledby="corolla-title">
+          <img src="https://images.unsplash.com/photo-1618843479313-40f5c0c0c1ff" alt="Toyota Corolla estacionado" loading="lazy">
+          <div class="card-content">
+            <h4 id="corolla-title">Toyota Corolla</h4>
+            <p class="details">2019 · 88.000 km · Automático</p>
+            <p class="price">$16.200.000</p>
+            <a href="auto.html?auto=corolla">Ver detalles</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 D.C MOTORS · Venta de Vehículos
+  </footer>
+
+</body>
+</html>
